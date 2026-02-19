@@ -1,0 +1,8 @@
+{
+  "name": "LuminaWrite - AI-Powered Professional Blog Engine",
+  "description": "A high-performance, professional blogging platform featuring AI-assisted drafting, real-time analytics, and a sophisticated developer-grade UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
